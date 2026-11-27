@@ -46,6 +46,9 @@ Googleによる情報の利用については、<a href="https://policies.google
 - Font Awesome
 - jQuery(code.jquery.com)
 - 思惟奈ちゃんのステータスページ(status.sina-chan.com)
+- サイトシール(gmo-cybersecurity.com)
+
+また、一部の記事では、外部のサイトにある画像を表示しています。この際にも、IPアドレスなどのアクセス情報が、その画像の配信元に送信されます。
 
 ## III. Cookieについて
 
