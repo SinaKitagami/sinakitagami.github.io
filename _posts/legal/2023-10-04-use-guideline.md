@@ -28,7 +28,7 @@ categories:
 
 - <a href="{{site.url}}/legal/tos" class="a-orange">全体利用規約</a>
 - <a href="{{site.url}}/legal/penalty" class="a-orange">ペナルティポリシー</a>(全体利用規約とあわせて適用されます)
-- <a href="{{site.url}}/legal/app-privacy-policy" class="a-orange">Botプライバシーポリシー</a>(全体利用規約とあわせて適用されます)
+- <a href="{{site.url}}/legal/bot-privacy-policy" class="a-orange">Botプライバシーポリシー</a>(全体利用規約とあわせて適用されます)
 
 特定の機能や制度を利用する場合は、これらに加えて、以下の個別利用規約が適用されます。
 
@@ -36,7 +36,9 @@ categories:
 - <a href="{{site.url}}/legal/bmail-tos" class="a-orange">ボトルメール利用規約</a>
 - <a href="{{site.url}}/legal/partner-verify" class="a-orange">パートナー・認証ポリシー</a>
 
-本サービスのいずれかを利用した時点で、これらに同意したものとみなされます。全体利用規約・個別利用規約・ペナルティポリシーを改定する場合は、公式サイトとDiscordサポートサーバーでお知らせし、原則としてお知らせから7日後に施行します。
+本サービスのいずれかを利用した時点で、全体利用規約・個別利用規約・ペナルティポリシーに同意し、Botプライバシーポリシーの内容を確認したものとみなされます。
+
+全体利用規約・個別利用規約・ペナルティポリシーを改定する場合は、公式サイトとDiscordサポートサーバーでお知らせし、原則としてお知らせから7日後に施行します。
 
 ## III. 基本的な禁止事項
 

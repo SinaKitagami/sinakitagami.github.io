@@ -14,13 +14,13 @@ categories:
 
 ## I. 適用範囲
 
-本ポリシーは、Discord Bot「思惟奈ちゃん」を運営・管理する者(以下「運営」といいます。運営から権限を与えられた者を含みます。)が実施する、以下のパートナー・認証制度の要件、審査、失効、再審査について定めるものです。
+本ポリシーは、運営が実施する、以下のパートナー・認証制度の要件、審査、失効、再審査について定めるものです。本ポリシーで「運営」とは、Discord Bot「思惟奈ちゃん」を運営・管理する者をいい、運営から権限を与えられた者を含みます。
 
 - パートナーBot
 - パートナーサーバー
 - 認証済みユーザー
 
-これらの制度を利用する場合は、<a href="{{site.url}}/legal/tos" class="a-orange">全体利用規約</a>と本ポリシーの両方が適用されます。ペナルティと情報の取り扱いについては、<a href="{{site.url}}/legal/penalty" class="a-orange">ペナルティポリシー</a>と<a href="{{site.url}}/legal/app-privacy-policy" class="a-orange">Botプライバシーポリシー</a>をご確認ください。
+これらの制度を利用する場合は、<a href="{{site.url}}/legal/tos" class="a-orange">全体利用規約</a>と本ポリシーの両方が適用されます。ペナルティと情報の取り扱いについては、<a href="{{site.url}}/legal/penalty" class="a-orange">ペナルティポリシー</a>と<a href="{{site.url}}/legal/bot-privacy-policy" class="a-orange">Botプライバシーポリシー</a>をご確認ください。
 
 ## II. パートナーBot
 

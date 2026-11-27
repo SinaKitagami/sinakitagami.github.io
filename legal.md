@@ -24,7 +24,7 @@ date: 2023より
 <a href="{{site.url}}/legal/penalty" class="a-orange">ペナルティポリシー</a><br>
 現行バージョン: 2.0
 
-<a href="{{site.url}}/legal/app-privacy-policy" class="a-orange">Botプライバシーポリシー</a><br>
+<a href="{{site.url}}/legal/bot-privacy-policy" class="a-orange">Botプライバシーポリシー</a><br>
 現行バージョン: 2.1
 
 <a href="{{site.url}}/legal/use-guideline" class="a-orange">利用ガイドライン</a><br>
