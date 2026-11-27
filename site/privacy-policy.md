@@ -12,7 +12,7 @@ author: Team Sina
 
 本ポリシーは、思惟奈ちゃんの公式サイト(home.sina-chan.com。以下「当サイト」といいます。)で、閲覧された方の情報をどのように取り扱うかを定めるものです。当サイトは、思惟奈ちゃんを運営・管理する者(以下「運営」といいます。)が管理しています。
 
-Discordアプリ「思惟奈ちゃん」での情報の取り扱いは、本ポリシーではなく、<a href="{{site.url}}/legal/app-privacy-policy" class="a-orange">アプリプライバシーポリシー</a>に定めています。
+Discord Bot「思惟奈ちゃん」での情報の取り扱いは、本ポリシーではなく、<a href="{{site.url}}/legal/app-privacy-policy" class="a-orange">Botプライバシーポリシー</a>に定めています。
 
 ## I. 取得する情報
 
