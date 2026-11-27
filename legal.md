@@ -16,7 +16,7 @@ date: 2023より
 
 ---
 
-### 全体利用規約・ポリシー・ガイドライン
+### 全体利用規約・ポリシー
 
 <a href="{{site.url}}/legal/tos" class="a-orange">全体利用規約</a><br>
 現行バージョン: 2.0
@@ -26,9 +26,6 @@ date: 2023より
 
 <a href="{{site.url}}/legal/bot-privacy-policy" class="a-orange">Botプライバシーポリシー</a><br>
 現行バージョン: 2.1
-
-<a href="{{site.url}}/legal/use-guideline" class="a-orange">利用ガイドライン</a><br>
-現行バージョン: 2.0
 
 ### 個別利用規約
 
