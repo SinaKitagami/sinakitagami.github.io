@@ -12,6 +12,7 @@ author: Team Sina
 主な変更点は以下のとおりです。
 
 - 各文書の「アプリ」の表記を「Bot」に変更しました。
+- ペナルティポリシーとBotプライバシーポリシーを、全体利用規約とあわせて適用されるポリシーとして位置付け、各文書の位置付けを<a href="{{site.url}}/legal/tos" class="a-orange">全体利用規約</a>IIに表で示しました。
 - 共通利用規約とアプリ利用規約を、<a href="{{site.url}}/legal/tos" class="a-orange">全体利用規約</a>に統合しました。
 - <a href="{{site.url}}/legal/penalty" class="a-orange">ペナルティポリシー</a>を改定しました。主な内容は次のとおりです。
   - 一時利用停止の期間を、7日間・14日間・30日間に変更しました。
