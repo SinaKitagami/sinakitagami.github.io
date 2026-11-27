@@ -14,7 +14,7 @@ author: Team Sina
 
 Discord Bot「思惟奈ちゃん」での情報の取り扱いは、本ポリシーではなく、<a href="{{site.url}}/legal/bot-privacy-policy" class="a-orange">Botプライバシーポリシー</a>に定めています。
 
-## I. 取得する情報
+## 1. 取得する情報
 
 当サイトでは、閲覧された方の氏名やメールアドレスなどを入力していただくことはありません。当サイトの閲覧に伴い、以下の情報が、次の章に記載するサービスの提供者に送信されます。
 
@@ -22,23 +22,23 @@ Discord Bot「思惟奈ちゃん」での情報の取り扱いは、本ポリシ
 - ブラウザや端末の種類、閲覧したページ、閲覧した日時などのアクセス情報
 - Cookieなどに保存された、ブラウザを識別するための情報
 
-## II. 利用しているサービス
+## 2. 利用しているサービス
 
-### 1. サイトの配信
+### 2.1. サイトの配信
 
 当サイトは、GitHub, Inc.のGitHub Pagesで公開し、Cloudflare, Inc.のサービスを経由して配信しています。当サイトへのアクセスの際に、IPアドレスなどのアクセス情報が、これらの事業者に送信されます。
 
-### 2. Google アナリティクス・Google タグマネージャー
+### 2.2. Google アナリティクス・Google タグマネージャー
 
 当サイトでは、利用状況を把握するために、Google LLCのGoogle アナリティクスとGoogle タグマネージャーを利用しています。Google アナリティクスは、Cookieを使用してアクセス情報を収集します。収集された情報は、Googleのプライバシーポリシーに従って取り扱われます。
 
 Googleによる情報の利用については、<a href="https://policies.google.com/technologies/partner-sites?hl=ja" class="a-orange">Google のサービスを使用するサイトやアプリから収集した情報の Google による使用</a>をご覧ください。
 
-### 3. reCAPTCHA Enterprise
+### 2.3. reCAPTCHA Enterprise
 
 当サイトでは、不正な利用を防止するために、Google LLCのreCAPTCHA Enterpriseのスクリプトを読み込んでいます。この際に、IPアドレス、ブラウザや端末に関する情報などがGoogleに送信される場合があります。
 
-### 4. フォント・スクリプトなどの配信
+### 2.4. フォント・スクリプトなどの配信
 
 当サイトの表示のために、以下の配信元からフォント、スクリプト、埋め込み表示を読み込んでいます。この際に、IPアドレスなどのアクセス情報が、それぞれの配信元に送信されます。
 
@@ -50,22 +50,22 @@ Googleによる情報の利用については、<a href="https://policies.google
 
 また、一部の記事では、外部のサイトにある画像を表示しています。この際にも、IPアドレスなどのアクセス情報が、その画像の配信元に送信されます。
 
-## III. Cookieについて
+## 3. Cookieについて
 
-当サイトでは、IIに記載したサービスの一部(Google アナリティクスなど)によって、Cookieが使用されます。Cookieは、ご利用のブラウザの設定で、いつでも削除・無効化できます。方法は、ご利用のブラウザのヘルプをご覧ください。
+当サイトでは、2章に記載したサービスの一部(Google アナリティクスなど)によって、Cookieが使用されます。Cookieは、ご利用のブラウザの設定で、いつでも削除・無効化できます。方法は、ご利用のブラウザのヘルプをご覧ください。
 
 - <a href="https://support.google.com/chrome/answer/95647" class="a-orange">Google Chrome</a>
 - <a href="https://support.mozilla.org/ja/kb/clear-cookies-and-site-data-firefox" class="a-orange">Firefox</a>
 - <a href="https://support.microsoft.com/ja-jp/help/4027947/microsoft-edge-delete-cookies" class="a-orange">Microsoft Edge</a>
 
-## IV. 外部サイトへのリンク
+## 4. 外部サイトへのリンク
 
 当サイトには、サポートセンター、各種フォームなど、外部のサイトへのリンクがあります。リンク先での情報の取り扱いは、リンク先のサイトのポリシーに従います。
 
-## V. 本ポリシーの変更
+## 5. 本ポリシーの変更
 
 本ポリシーは、必要に応じて変更することがあります。変更後の本ポリシーは、本ページに掲載した時点から効力を生じます。
 
-## VI. お問い合わせ
+## 6. お問い合わせ
 
 本ポリシーに関するお問い合わせは、<a href="https://support.center.sina-chan.com/servicedesk/customer/portal/1/group/15/create/17" class="a-orange">問い合わせフォーム</a>からお送りください。
