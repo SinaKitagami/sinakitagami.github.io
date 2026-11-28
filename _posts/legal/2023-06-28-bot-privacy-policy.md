@@ -6,11 +6,11 @@ categories:
 ---
 <u>このBotプライバシーポリシー(以下「本ポリシー」といいます。)は、<a href="{{site.url}}/legal/tos" class="a-orange">全体利用規約</a>とあわせて適用されるポリシーです。</u>
 
-掲載日(最終更新日): 2026年11月27日
+掲載日(最終更新日): 2026年11月29日
 
-施行日: 2026年11月27日
+施行日: 2026年11月29日
 
-2026年11月27日に、名称とURLを変更し、ペナルティの記録と、その保管に使う外部サービス(Google AppSheet)を追記しました(変更の一覧は<a href="{{site.url}}/legal/release-note" class="a-orange">Release Note</a>をご覧ください)。
+2026年11月29日に、名称とURLを変更し、ペナルティの記録と、その保管に使う外部サービス(Google AppSheet)を追記しました(変更の一覧は<a href="{{site.url}}/legal/release-note" class="a-orange">Release Note</a>をご覧ください)。
 
 ---
 
