@@ -30,7 +30,7 @@ date: 2023より
 ### 個別利用規約
 
 <a href="{{site.url}}/legal/gchat-tos" class="a-orange">グローバルチャット利用規約</a><br>
-現行バージョン: 2.0
+現行バージョン: 2.0.1
 
 <a href="{{site.url}}/legal/bmail-tos" class="a-orange">ボトルメール利用規約</a><br>
 現行バージョン: 2.0
